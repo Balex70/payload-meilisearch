@@ -53,7 +53,7 @@ export const createOrUpdateCollection: CollectionAfterChangeHookWithArgs =
 
           const keyValuePair = {
             [key]: callback
-              ? callback(dataRef[field.name])
+              ? callback(dataRef[field.name], dataRef)
               : dataRef[field.name],
           };
 
